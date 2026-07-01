@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Установка натяжных потолков в Москве — СтильПотолок | премиум монтаж</title>
+  <meta name="description" content="СтильПотолок — премиальная установка натяжных потолков в Москве: тканевые Clipso, бесщелевые профили, теневые системы. Индивидуальный подбор фактур, гарантия 10 лет.">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #7c3aed;
+      --accent-hover: #6d28d9;
+      --accent2: #f59e0b;
+      --bg-soft: #faf5ff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --max: 1080px;
+      --radius: 14px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Manrope", system-ui, sans-serif;
+      color: var(--text);
+      line-height: 1.65;
+      background: #fff;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,.96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding: 14px 0; flex-wrap: wrap;
+    }
+    .logo { font-weight: 800; font-size: 1.2rem; color: var(--text); }
+    .logo span { display: block; font-size: .72rem; font-weight: 500; color: var(--muted); }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 18px; flex-wrap: wrap; font-size: .88rem; font-weight: 600; }
+    nav a { color: #334155; }
+    .phone { font-weight: 700; white-space: nowrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 22px; border-radius: 999px; font-weight: 700; font-size: .9rem;
+      border: none; cursor: pointer; background: var(--accent); color: #fff;
+    }
+    .btn:hover { background: var(--accent-hover); color: #fff; }
+    .btn-outline { background: transparent; border: 2px solid var(--accent); color: var(--accent); }
+    .hero {
+      background: linear-gradient(135deg, var(--bg-soft) 0%, #fff 60%);
+      padding: 56px 0 48px;
+    }
+    .hero h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); line-height: 1.2; margin: 0 0 16px; }
+    .hero-lead { font-size: 1.08rem; color: #334155; max-width: 720px; margin-bottom: 24px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 28px; }
+    .badge { background: #fff; border: 1px solid var(--border); padding: 8px 14px; border-radius: 999px; font-size: .85rem; font-weight: 600; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    section { padding: 48px 0; }
+    section:nth-child(even) { background: var(--bg-soft); }
+    h2 { font-size: 1.65rem; margin: 0 0 16px; }
+    h3 { font-size: 1.1rem; margin: 0 0 8px; }
+    p { margin: 0 0 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-top: 24px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+    .steps { counter-reset: step; list-style: none; padding: 0; margin: 24px 0 0; }
+    .steps li {
+      counter-increment: step; position: relative; padding-left: 48px; margin-bottom: 18px;
+    }
+    .steps li::before {
+      content: counter(step); position: absolute; left: 0; top: 0;
+      width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff;
+      display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: .9rem;
+    }
+    .price-table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: .95rem; }
+    .price-table th, .price-table td { border: 1px solid var(--border); padding: 12px 14px; text-align: left; }
+    .price-table th { background: #fff; }
+    .faq-list details { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+    .faq-list summary { cursor: pointer; font-weight: 700; }
+    .cta {
+      background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+      color: #fff; border-radius: var(--radius); padding: 36px 28px; text-align: center;
+    }
+    .cta h2 { color: #fff; }
+    .cta p { color: rgba(255,255,255,.9); max-width: 560px; margin: 0 auto 20px; }
+    .cta .btn { background: #fff; color: var(--accent); }
+    footer { background: #0f172a; color: #cbd5e1; padding: 36px 0; font-size: .9rem; }
+    footer a { color: #e2e8f0; }
+    footer .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; }
+    @media (max-width: 700px) {
+      nav { display: none; }
+      .header-inner { justify-content: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap header-inner">
+      <a href="#" class="logo">СтильПотолок<span>Премиальные натяжные потолки для вашего дома</span></a>
+      <nav aria-label="Основное меню">
+        <ul>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#prices">Цены</a></li>
+          <li><a href="#process">Этапы</a></li>
+          <li><a href="#about">О компании</a></li>
+          <li><a href="#faq">Вопросы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="phone" href="tel:+74952215674">+7 (495) 221-56-74</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Премиальная установка натяжных потолков в Москве</h1>
+        <p class="hero-lead">«СтильПотолок» — московская компания, которая устанавливает натяжные потолки премиального сегмента: тканевые полотна Clipso и Descor, бесщелевые и теневые профили, скрытые карнизы. Работаем с дизайнерами и частными заказчиками, уделяя внимание деталям отделки и качеству стыков.</p>
+        <div class="badges">
+          <span class="badge">Бесплатный замер</span>
+          <span class="badge">Монтаж за 1 день</span>
+          <span class="badge">от 680 ₽/м²</span>
+          <span class="badge">Работаем по Москве и МО</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn" href="#contacts">Вызвать замерщика</a>
+          <a class="btn btn-outline" href="#prices">Смотреть цены</a>
+        </div>
+      </div>
+    </section>
+
+    
+      <section id="services">
+        <h2>Премиальные решения для натяжных потолков</h2>
+        <p>«СтильПотолок» работает с материалами, которые выглядят благородно и служат десятилетиями. Мы устанавливаем как классические ПВХ-потолки, так и тканевые системы без нагрева помещения при монтаже.</p>
+        <div class="grid-3">
+          <article class="card"><h3>Тканевые потолки Clipso</h3><p>Дышащее полотно, монтаж без тепловой пушки, идеально для спален и загородных домов. От <strong>1 350 ₽/м²</strong>.</p></article>
+          <article class="card"><h3>Бесщелевые системы</h3><p>Профиль примыкает к стене без декоративной вставки — чистая архитектурная линия.</p></article>
+          <article class="card"><h3>Теневые профили</h3><p>Тонкая теневая щель по периметру подчёркивает геометрию потолка и стен.</p></article>
+          <article class="card"><h3>Сатин и мат премиум</h3><p>Богатая палитра оттенков, ровная фактура без «пластикового» блеска.</p></article>
+          <article class="card"><h3>Скрытые карнизы</h3><p>Ниша под шторы встраивается в потолочную систему — окно выглядит выше и аккуратнее.</p></article>
+          <article class="card"><h3>Акустические потолки</h3><p>Микроперфорация снижает эхо в больших залах и open-space офисах.</p></article>
+        </div>
+      </section>
+
+    <section id="prices">
+      <div class="wrap">
+        <h2>Цены на установку натяжных потолков в Москве</h2>
+        <p>Ниже — ориентировочные цены «СтильПотолок» на 2026 год. Итоговая смета зависит от площади, периметра, количества углов, труб, люстр и выбранного профиля. Точный расчёт делаем на бесплатном замере — он ни к чему не обязывает.</p>
+        <table class="price-table">
+          <thead>
+            <tr><th>Вид потолка</th><th>Цена от</th><th>Примечание</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Матовый ПВХ</td><td>680 ₽/м²</td><td>Белый или цветной, стандартная ширина</td></tr>
+            <tr><td>Глянцевый ПВХ</td><td>720 ₽/м²</td><td>Визуально увеличивает высоту</td></tr>
+            <tr><td>Сатиновый ПВХ</td><td>750 ₽/м²</td><td>Мягкий блеск без зеркальности</td></tr>
+            <tr><td>Тканевый</td><td>1 200–1 400 ₽/м²</td><td>Монтаж без нагрева помещения</td></tr>
+            <tr><td>Двухуровневый</td><td>от 1 350 ₽/м²</td><td>Зависит от конфигурации уровней</td></tr>
+            <tr><td>Парящий / с подсветкой</td><td>от 1 700 ₽/м²</td><td>LED-лента и алюминиевый профиль</td></tr>
+            <tr><td>Установка светильника</td><td>от 350 ₽/шт.</td><td>С закладной платформой</td></tr>
+            <tr><td>Обход трубы</td><td>от 250 ₽/шт.</td><td>Ванная, кухня</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:18px">В стоимость монтажа обычно входят: полотно, багет, крепёж, работа мастеров, разметка и установка заказанных светильников. Демонтаж старого потолка и сложная подготовка базы оцениваются отдельно.</p>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="wrap">
+        <h2>Как проходит установка натяжного потолка</h2>
+        <p>Мы выстроили процесс так, чтобы заказчик понимал сроки и итоговую цену до подписания договора. Средний срок от заявки до готового потолка в одной комнате — 1–3 дня при наличии полотна на складе.</p>
+        <ol class="steps">
+          <li><strong>Заявка и консультация.</strong> Вы оставляете телефон или звоните. Менеджер уточняет адрес, площадь и пожелания по фактуре и свету.</li>
+          <li><strong>Бесплатный замер.</strong> Специалист приезжает с образцами, измеряет помещение, отмечает трубы, ниши, карнизы и точки освещения.</li>
+          <li><strong>Смета и договор.</strong> Фиксируем стоимость, срок монтажа и гарантийные обязательства. При необходимости согласуем рассрочку.</li>
+          <li><strong>Монтаж.</strong> Бригада устанавливает профиль, крепит полотно, монтирует светильники, проверяет ровность и чистоту швов.</li>
+          <li><strong>Сдача объекта.</strong> Вы принимаете работу, получаете гарантийный талон и рекомендации по уходу за потолком.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>О компании «СтильПотолок»</h2>
+        <p>«СтильПотолок» — московская компания, специализирующаяся на установке натяжных потолков под ключ. Мы обслуживаем все округа Москвы и ближайшее Подмосковье: Химки, Мытищи, Балашиху, Люберцы, Одинцово, Красногорск и другие города в радиусе до 50 км от МКАД.</p>
+        
+        <p>Компания «СтильПотолок» с 2012 года специализируется на сложных и премиальных потолочных системах. В штате — 9 сертифицированных бригад, прошедшие обучение у производителей Clipso и MSD. За годы работы смонтировано более 6 200 объектов в элитных новостройках Москва-Сити, Хамовников, Кутузовского проспекта и загородных посёлках.</p>
+        <p>Мы уделяем внимание стыкам с обоями, декоративным панелями и встроенной мебелью. Теневой и бесщелевой профиль требует точной подготовки стен — наши замерщики оценивают допуски заранее и честно говорят, когда нужна дополнительная штукатурка.</p>
+        <p>Для тканевых потолков используем монтаж без нагрева: это безопасно для свежего ремонта и позволяет устанавливать полотно в помещениях с деревянными перекрытиями.</p>
+        <p>Натяжной потолок — один из самых быстрых способов получить ровную поверхность без мокрой штукатурки. Полотно скрывает трещины и неровности плиты, позволяет встроить точечное освещение и не требует покраски. При правильном монтаже срок службы составляет 15–20 лет: ПВХ не выцветает, не облагается плесенью и легко моется мягкой тканью.</p>
+        <p>Если Вы выбираете подрядчика по отзывам и цене — приглашаем сравнить нашу смету с предложениями других компаний. На замере мастер покажет реальные образцы и объяснит, чем отличаются бюджетное и премиальное полотна, какой профиль лучше для ванной и как подготовить комнату к монтажу.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Преимущества натяжных потолков для квартиры в Москве</h2>
+        <div class="grid-3">
+          <article class="card"><h3>Быстрый монтаж</h3><p>Одна комната — несколько часов. Нет долгой сушки, как после штукатурки и покраски.</p></article>
+          <article class="card"><h3>Ровная поверхность</h3><p>Полотно натягивается и повторяет заданный уровень — швы на стандартных комнатах почти незаметны.</p></article>
+          <article class="card"><h3>Защита от протечек</h3><p>ПВХ удерживает воду при затоплении соседями, сохраняя мебель и напольное покрытие.</p></article>
+          <article class="card"><h3>Любое освещение</h3><p>Точечные светильники, люстры, треки и скрытая подсветка — закладные закладываются при монтаже.</p></article>
+          <article class="card"><h3>Уход</h3><p>Достаточно протирать мягкой влажной салфеткой; для глянца используют средства без абразива.</p></article>
+          <article class="card"><h3>Долгий срок службы</h3><p>Качественное полотно и профиль служат десятилетиями без перекраски и обновления штукатурки.</p></article>
+        </div>
+      </div>
+    </section>
+
+    
+      <section id="faq">
+        <h2>Частые вопросы об установке натяжных потолков</h2>
+        <div class="faq-list">
+          <details><summary>Сколько стоит установка натяжного потолка в Москве?</summary><p>Цена зависит от площади, типа полотна и количества углов, светильников и труб. В «СтильПотолок» базовый матовый потолок — от 680 ₽/м² с монтажом. Точную сумму называем после бесплатного замера.</p></details>
+          <details><summary>Сколько времени занимает монтаж?</summary><p>Стандартная комната 12–18 м² — 3–5 часов. Двухуровневые и сложные конструкции могут занять до одного рабочего дня. Мебель из комнаты желательно сдвинуть от стен; тяжёлые предметы помогаем защитить плёнкой.</p></details>
+          <details><summary>Можно ли устанавливать потолок зимой?</summary><p>Да, если в квартире не ниже +5 °C. В отапливаемых квартирах Москвы монтаж выполняется круглый год.</p></details>
+          <details><summary>Даёте ли Вы гарантию?</summary><p>Да. На полотно и работы предоставляется письменная гарантия. Срок зависит от типа материала — уточняется в договоре при заказе.</p></details>
+          <details><summary>Что делать, если соседи сверху затопили?</summary><p>Натяжное полотно удерживает воду и защищает ремонт. После устранения протечки мастер сливает воду или аккуратно просушивает полотно. При необходимости выполняем замену полотна.</p></details><details><summary>Чем тканевый потолок отличается от ПВХ?</summary><p>Ткань монтируется без нагрева, дышит, устойчива к низким температурам. ПВХ — шире палитра и ниже цена на базовые варианты.</p></details></div>
+      </section>
+
+    <section id="contacts">
+      <div class="wrap">
+        <div class="cta">
+          <h2>Закажите бесплатный замер в Москве</h2>
+          <p>Оставьте заявку — перезвоним в течение 15 минут в рабочее время, согласуем удобный день выезда и подготовим предварительный расчёт.</p>
+          <a class="btn" href="tel:+74952215674">Позвонить: +7 (495) 221-56-74</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap cols">
+      <div>
+        <strong style="color:#fff;font-size:1.1rem">СтильПотолок</strong>
+        <p>Премиальные натяжные потолки для вашего дома. Установка натяжных потолков в Москве и Московской области.</p>
+      </div>
+      <div>
+        <strong style="color:#fff">Контакты</strong>
+        <p>Телефон: <a href="tel:+74952215674">+7 (495) 221-56-74</a><br>
+        Email: <a href="mailto:hello@stil-potolok.ru">hello@stil-potolok.ru</a><br>
+        Адрес: г. Москва, ул. Большая Ордынка, д. 17, стр. 2</p>
+      </div>
+      <div>
+        <strong style="color:#fff">Режим работы</strong>
+        <p>Ежедневно с 9:00 до 20:00<br>Выезд замерщика по предварительной записи</p>
+      </div>
+    </div>
+    <div class="wrap" style="margin-top:24px;padding-top:16px;border-top:1px solid #334155;font-size:.8rem;color:#94a3b8">
+      © 2026 СтильПотолок. Информация на сайте не является публичной офертой. Цены и условия уточняйте у менеджера.
+    </div>
+  </footer>
+</body>
+</html>
